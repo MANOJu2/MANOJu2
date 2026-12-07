@@ -1,222 +1,107 @@
-&#x20;\<div align="center">
+<!-- HERO -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B1F,50:7C3AED,100:A855F7&height=260&section=header&text=Usilla%20Manoj&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Engineering%20Student&descSize=18&descAlignY=57" width="100%" alt="Usilla Manoj, Computer Science Engineering Student" />
+</p>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090014,50:5B21B6,100\:C084FC&text=USILLA%20MANOJ&fontSize=52&fontColor=FFFFFF&animation=fadeIn&desc=COMPUTER%20SCIENCE%20STUDENT&descAlignY=70&descColor=E9D5FF](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:090014,50:5B21B6,100\:C084FC\&text=USILLA%20MANOJ\&fontSize=52\&fontColor=FFFFFF\&animation=fadeIn\&desc=COMPUTER%20SCIENCE%20STUDENT\&descAlignY=70\&descColor=E9D5FF)" width="100%">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=600&height=50&lines=Hello%2C+World!+I'm+Manoj;Learning+by+writing+code;Curious+about+what+runs+behind+the+screen" alt="Animated introduction" />
+</p>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Exploring+Technology;Learning+Python+and+Java;Future+Software+Developer](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=2500\&pause=900\&color=C084FC\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub!;Exploring+Technology;Learning+Python+and+Java;Future+Software+Developer)" />
+<!-- ABOUT -->
+<h3 align="center"><code>~/about</code></h3>
 
-\<br>
+<table align="center" width="100%">
+  <tr>
+    <td width="58%" valign="middle">
+      <h3>👋 Hey there</h3>
+      <p>I'm a <b>Computer Science Engineering student</b> building my foundations one concept at a time.</p>
+      <p>I enjoy understanding how software works, from the code on screen to the systems that run it.</p>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/Role-CSE_Student-7C3AED?style=for-the-badge&labelColor=0D0B1F" alt="Role: CSE Student" /><br /><br />
+      <img src="https://img.shields.io/badge/Mode-Learning-A855F7?style=for-the-badge&labelColor=0D0B1F" alt="Mode: Learning" /><br /><br />
+      <img src="https://img.shields.io/badge/Mindset-Stay_Curious-C4B5FD?style=for-the-badge&labelColor=0D0B1F" alt="Mindset: Stay Curious" />
+    </td>
+  </tr>
+</table>
 
-\<img src="[https://img.shields.io/badge/LEARN-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white](https://img.shields.io/badge/LEARN-7C3AED?style=for-the-badge\&logo=bookstack\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/BUILD-A855F7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/BUILD-A855F7?style=for-the-badge\&logo=github\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/GROW-C084FC?style=for-the-badge&logo=rocket&logoColor=white](https://img.shields.io/badge/GROW-C084FC?style=for-the-badge\&logo=rocket\&logoColor=white)">
+<!-- TERMINAL -->
+<h3 align="center"><code>~/terminal</code></h3>
 
-\</div>
+```bash
+manoj@github:~$ whoami
+Usilla Manoj
 
----
+manoj@github:~$ ls ./interests
+software-development/   artificial-intelligence/   programming/
+backend-development/    cloud-computing/           devops/
 
-\<table width="100%">
-\<tr>
-\<td width="60%" valign="top">
-
-## 💜 ABOUT ME
-
-Hey! I'm **Usilla Manoj** 👋
-
-I'm a Computer Science Engineering student interested in programming, software development, and emerging technologies.
-
-- 🎓 Computer Science Engineering Student
-- 💻 Exploring programming languages
-- 🤖 Interested in Artificial Intelligence
-- ⚙️ Learning backend development
-- ☁️ Exploring Cloud and DevOps
-- 🌱 Always learning something new
-
-\</td>
-\<td width="40%" align="center">
-
-\<img src="[https://skillicons.dev/icons?i=github,python,java&theme=dark](https://skillicons.dev/icons?i=github,python,java\&theme=dark)" width="200">
-
-### MY MINDSET
-
-\<img src="[https://img.shields.io/badge/THINK-1A1025?style=for-the-badge](https://img.shields.io/badge/THINK-1A1025?style=for-the-badge)">
-\<br>
-⬇️
-\<br>
-\<img src="[https://img.shields.io/badge/LEARN-30105E?style=for-the-badge](https://img.shields.io/badge/LEARN-30105E?style=for-the-badge)">
-\<br>
-⬇️
-\<br>
-\<img src="[https://img.shields.io/badge/IMPROVE-5B21B6?style=for-the-badge](https://img.shields.io/badge/IMPROVE-5B21B6?style=for-the-badge)">
-\<br>
-⬇️
-\<br>
-\<img src="[https://img.shields.io/badge/GROW-9333EA?style=for-the-badge](https://img.shields.io/badge/GROW-9333EA?style=for-the-badge)">
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<div align="center">
-
-## ⚡ TECH STACK
-
-### 💻 Programming Languages
-
-\<img src="[https://skillicons.dev/icons?i=python,java](https://skillicons.dev/icons?i=python,java)" />
-
-### 🌐 Frontend Development
-
-\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-
-### ⚙️ Backend & Database
-
-\<img src="[https://skillicons.dev/icons?i=spring,mysql](https://skillicons.dev/icons?i=spring,mysql)" />
-
-### ☁️ Cloud & DevOps
-
-\<img src="[https://skillicons.dev/icons?i=docker,kubernetes,githubactions](https://skillicons.dev/icons?i=docker,kubernetes,githubactions)" />
-
-### 🛠️ Tools
-
-\<img src="[https://skillicons.dev/icons?i=vscode,git,github](https://skillicons.dev/icons?i=vscode,git,github)" />
-
-\</div>
-
----
-
-## 🧠 CURRENT LEARNING JOURNEY
-
-\<table width="100%">
-\<tr>
-\<td align="center" width="33%">
-
-\<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" width="55">
-
-**PYTHON**
-
-\<sub>Programming fundamentals\</sub>
-
-\</td>
-\<td align="center" width="33%">
-
-\<img src="[https://skillicons.dev/icons?i=java&theme=dark](https://skillicons.dev/icons?i=java\&theme=dark)" width="55">
-
-**JAVA**
-
-\<sub>OOP and problem solving\</sub>
-
-\</td>
-\<td align="center" width="33%">
-
-\<img src="[https://skillicons.dev/icons?i=spring&theme=dark](https://skillicons.dev/icons?i=spring\&theme=dark)" width="55">
-
-**SPRING**
-
-\<sub>Backend development\</sub>
-
-\</td>
-\</tr>
-\<tr>
-\<td align="center">
-
-\<img src="[https://skillicons.dev/icons?i=react&theme=dark](https://skillicons.dev/icons?i=react\&theme=dark)" width="55">
-
-**REACT**
-
-\<sub>Frontend development\</sub>
-
-\</td>
-\<td align="center">
-
-\<img src="[https://skillicons.dev/icons?i=docker&theme=dark](https://skillicons.dev/icons?i=docker\&theme=dark)" width="55">
-
-**DOCKER**
-
-\<sub>Container technology\</sub>
-
-\</td>
-\<td align="center">
-
-\<img src="[https://skillicons.dev/icons?i=kubernetes&theme=dark](https://skillicons.dev/icons?i=kubernetes\&theme=dark)" width="55">
-
-**KUBERNETES**
-
-\<sub>Container orchestration\</sub>
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<div align="center">
-
-## 🖥️ DEVELOPER MODE
-
-\</div>
-
-```text
-┌──────────────────────────────────────────────┐
-│             USILLA MANOJ                     │
-├──────────────────────────────────────────────┤
-│                                              │
-│   STATUS       : Always Learning             │
-│   INTEREST     : Software Development        │
-│   EXPLORING    : Artificial Intelligence     │
-│   LANGUAGES    : Python | Java               │
-│   GOAL         : Become a Better Developer   │
-│                                              │
-│   $ keep_learning();                         │
-│   $ keep_building();                         │
-│   $ never_give_up();                         │
-│                                              │
-└──────────────────────────────────────────────┘
+manoj@github:~$ ./status.sh
+[■■■■■■■■■■] curiosity loaded
+>> learning in progress_
 ```
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0B1F,50:A855F7,100:0D0B1F&height=3" width="100%" alt="" />
+</p>
 
-\<div align="center">
+<!-- STACK -->
+<h3 align="center"><code>~/toolbox</code></h3>
+<p align="center"><sub>Technologies I'm exploring and learning</sub></p>
 
-## 📊 GITHUB ANALYTICS
+<table align="center">
+  <tr>
+    <th>💜 Languages and Markup</th>
+    <th>🛠️ Data and Tools</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=py,java,html,css&theme=dark" alt="Python, Java, HTML, CSS" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="MySQL, Git, GitHub, VS Code" />
+    </td>
+  </tr>
+</table>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=midnight-purple\&hide_border=true\&bg_color=0D0718\&title_color=C084FC\&icon_color=A855F7\&text_color=FFFFFF)" width="49%">
+<!-- JOURNEY -->
+<h3 align="center"><code>~/learning-journey</code></h3>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=C084FC&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=midnight-purple\&hide_border=true\&bg_color=0D0718\&title_color=C084FC\&text_color=FFFFFF)" width="41%">
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="64" alt="React" />
+      <h4>Frontend</h4>
+      <img src="https://img.shields.io/badge/React-Exploring-7C3AED?style=flat-square&labelColor=0D0B1F" alt="React: Exploring" />
+    </td>
+    <td align="center" width="33%">
+      <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="64" alt="Spring Boot" />
+      <h4>Backend</h4>
+      <img src="https://img.shields.io/badge/Spring_Boot-Exploring-A855F7?style=flat-square&labelColor=0D0B1F" alt="Spring Boot: Exploring" />
+    </td>
+    <td align="center" width="33%">
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" height="64" alt="Docker and Kubernetes" />
+      <h4>Cloud and DevOps</h4>
+      <img src="https://img.shields.io/badge/Containers-Exploring-C4B5FD?style=flat-square&labelColor=0D0B1F" alt="Containers: Exploring" />
+    </td>
+  </tr>
+</table>
 
-\<br>\<br>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0B1F,50:A855F7,100:0D0B1F&height=3" width="100%" alt="" />
+</p>
 
-\<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=midnight-purple&hide_border=true&background=0D0718&ring=C084FC&fire=A855F7&currStreakLabel=C084FC](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=midnight-purple\&hide_border=true\&background=0D0718\&ring=C084FC\&fire=A855F7\&currStreakLabel=C084FC)" width="75%">
+<!-- ANALYTICS -->
+<h3 align="center"><code>~/analytics</code></h3>
 
-\</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D0B1F&title_color=A855F7&text_color=E5E7EB&icon_color=C4B5FD" height="180" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D0B1F&title_color=A855F7&text_color=E5E7EB" height="180" alt="Most used languages" />
+</p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D0B1F&ring=A855F7&fire=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=9CA3AF" width="70%" alt="GitHub streak" />
+</p>
 
-\<div align="center">
-
-## 📈 CONTRIBUTION GRAPH
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D0718&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME\&bg_color=0D0718\&color=C084FC\&line=A855F7\&point=FFFFFF\&area=true\&hide_border=true)" width="100%">
-
-\</div>
-
----
-
-\<div align="center">
-
-## 🌐 CONNECT WITH ME
-
-\<a href="[https://www.instagram.com/\_manoj.usilla\_](https://www.instagram.com/_manoj.usilla_)"> \<img src="[https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge\&logo=instagram\&logoColor=white)"> \</a> \<a href="mailto\:usillamanoj2005\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"> \</a> \<a href="[https://linkedin.com](https://linkedin.com)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"> \</a>
-
-\<br>\<br>
-
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=9333EA&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=PROFILE%20VIEWS\&color=9333EA\&style=for-the-badge)">
-
-\<br>\<br>
-
-### ✨ THINK • LEARN • BUILD • REPEAT ✨
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:090014,50:5B21B6,100\:C084FC&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:090014,50:5B21B6,100\:C084FC\&section=footer)" width="100%">
-
-\</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D
